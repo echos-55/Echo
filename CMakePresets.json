@@ -1,0 +1,71 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 25,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "msvc-base",
+      "hidden": true,
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64"
+    },
+    {
+      "name": "debug",
+      "displayName": "SHADOWS Debug",
+      "description": "Debug build",
+      "inherits": "msvc-base",
+      "binaryDir": "${sourceDir}/build/debug",
+      "cacheVariables": {
+        "CMAKE_POLICY_VERSION_MINIMUM": "3.5",
+        "SHADOWS_OUTPUT_NAME": "SHADOWS"
+      }
+    },
+    {
+      "name": "release",
+      "displayName": "SHADOWS Release",
+      "description": "Release build",
+      "inherits": "msvc-base",
+      "binaryDir": "${sourceDir}/build/release",
+      "cacheVariables": {
+        "SHADOWS_POLICY_VERSION_MINIMUM": "3.5",
+        "SHADOWS_PERF_LOG": "OFF",
+        "SHADOWS_WINDOWED_PROFILE": "OFF",
+        "SHADOWS_WINDOWED_SESSION": "OFF",
+        "SHADOWS_OUTPUT_NAME": "SHADOWS"
+      }
+    },
+    {
+      "name": "profile",
+      "displayName": "SHADOWS Profile",
+      "inherits": "release",
+      "binaryDir": "${sourceDir}/build/profile",
+      "cacheVariables": {
+        "SHADOWS_PERF_LOG": "ON",
+        "SHADOWS_OUTPUT_NAME": "SHADOWS-profile"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "debug",
+      "displayName": "Build SHADOWS Debug",
+      "configurePreset": "debug",
+      "configuration": "Debug"
+    },
+    {
+      "name": "release",
+      "displayName": "Build SHADOWS Release",
+      "configurePreset": "release",
+      "configuration": "Release"
+    },
+    {
+      "name": "profile",
+      "displayName": "Build SHADOWS Profile",
+      "configurePreset": "profile",
+      "configuration": "Release"
+    }
+  ]
+}

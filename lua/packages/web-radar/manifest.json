@@ -1,0 +1,9 @@
+{
+  "id": "echo_web_radar",
+  "name": "Echo Web Radar",
+  "version": "1.0.0",
+  "author": "Echo",
+  "description": "Opt-in private web radar with a local server and temporary tunnel",
+  "api_version": 1,
+  "entry": "main.lua"
+}

@@ -1,0 +1,11 @@
+#pragma once
+
+#include <array>
+#include <string_view>
+
+namespace scripting::trusted
+{
+
+
+inline constexpr std::array<std::string_view, 1> k_sha256{"@ECHO_RADAR_SHA256@"};
+}
