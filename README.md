@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <b> [ LOADER INSTALL ] https://github.com/echos-55/Echo/releases/download/v1.2.5/echo.exe
+</p>
+
+<p align="center">
   <b>Echo 1.2.5</b> · [FREE] Externes Aim, ESP Menu für Counter-Strike 2 · Windows x64 · C++23 
 </p>
 
