@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b> [ LOADER INSTALL ] https://github.com/echos-55/Echo/releases/download/v1.2.5/echo.exe
+  <b> [UNDETECTED] [ LOADER INSTALL ] https://github.com/echos-55/Echo/releases/download/v1.2.5/echo.exe
 </p>
 
 <p align="center">
