@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <b></b> Counter Strike 2 · WALLHACK · ESP · AIMBOT  
+  <b></b> Counter Strike 2 · ESP · AIMBOT  
 </p>
 
 <p align="center">
-  <b> [UNDETECTED] [ LOADER INSTALL ] https://github.com/echos-55/Echo/releases/download/v1.2.5/echo.exe
+  <b> [ LOADER INSTALL ] https://github.com/echos-55/Echo/releases/download/v1.2.5/echo.exe
 </p>
 
 
