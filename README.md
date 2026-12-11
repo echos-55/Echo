@@ -3,14 +3,21 @@
 </p>
 
 <p align="center">
-  <b> [UNDETECTED] [ LOADER INSTALL ] https://github.com/echos-55/Echo/releases/download/v1.2.5/echo.exe
+  <b></b> Counter Strike 2 · WALLHACK · ESP · AIMBOT  
 </p>
 
 <p align="center">
-  <b>Echo 1.2.5</b> · [FREE] Externes Aim, ESP Menu für Counter-Strike 2 · Windows x64 · C++23 
+  <b> [UNDETECTED] [ LOADER INSTALL ] https://github.com/echos-55/Echo/releases/download/v1.2.5/echo.exe
 </p>
 
 
+<p align="center">
+  <b></b>  [FREE] Externes Aim, ESP Menu für Counter-Strike 2 · Windows x64 · C++23 
+</p>
+
+<p align="center">
+  <b></b> 
+</p>
 
 > **Privates Repository.** Nur für den eigenen Gebrauch und für eingeladene Mitwirkende.
 
