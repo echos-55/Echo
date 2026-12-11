@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>Echo 1.2.5</b> · Externes Overlay für Counter-Strike 2 · Windows x64 · C++23
+  <b>Echo 1.2.5</b> · [FREE] Externes Aim, ESP Menu für Counter-Strike 2 · Windows x64 · C++23 
 </p>
 
 <p align="center">
