@@ -6,9 +6,7 @@
   <b>Echo 1.2.5</b> · [FREE] Externes Aim, ESP Menu für Counter-Strike 2 · Windows x64 · C++23 
 </p>
 
-<p align="center">
-  <img src=".github/assets/echo-header.gif" alt="Echo Vorschau" width="720">
-</p>
+
 
 > **Privates Repository.** Nur für den eigenen Gebrauch und für eingeladene Mitwirkende.
 
